@@ -121,3 +121,96 @@
 [submodule "sharetribe"]
 	path = sharetribe
 	url = git@github.com:sharetribe/sharetribe.git
+[submodule "fastlane"]
+	path = fastlane
+	url = git@github.com:fastlane/fastlane.git
+[submodule "metasploit-framework"]
+	path = metasploit-framework
+	url = git@github.com:rapid7/metasploit-framework.git
+[submodule "vagrant"]
+	path = vagrant
+	url = git@github.com:hashicorp/vagrant.git
+[submodule "sure"]
+	path = sure
+	url = git@github.com:we-promise/sure.git
+[submodule "docuseal"]
+	path = docuseal
+	url = git@github.com:docusealco/docuseal.git
+[submodule "openproject"]
+	path = openproject
+	url = git@github.com:opf/openproject.git
+[submodule "postal"]
+	path = postal
+	url = git@github.com:postalserver/postal.git
+[submodule "tmuxinator"]
+	path = tmuxinator
+	url = git@github.com:tmuxinator/tmuxinator.git
+[submodule "ubicloud"]
+	path = ubicloud
+	url = git@github.com:ubicloud/ubicloud.git
+[submodule "sinatra"]
+	path = sinatra
+	url = git@github.com:sinatra/sinatra.git
+[submodule "fpm"]
+	path = fpm
+	url = git@github.com:jordansissel/fpm.git
+[submodule "dawarich"]
+	path = dawarich
+	url = git@github.com:Freika/dawarich.git
+[submodule "gumroad"]
+	path = gumroad
+	url = git@github.com:antiwork/gumroad.git
+[submodule "wpscan"]
+	path = wpscan
+	url = git@github.com:wpscanteam/wpscan.git
+[submodule "paperclip"]
+	path = paperclip
+	url = git@github.com:thoughtbot/paperclip.git
+[submodule "bourbon"]
+	path = bourbon
+	url = git@github.com:thoughtbot/bourbon.git
+[submodule "carrierwave"]
+	path = carrierwave
+	url = git@github.com:carrierwaveuploader/carrierwave.git
+[submodule "pundit"]
+	path = pundit
+	url = git@github.com:varvet/pundit.git
+[submodule "omniauth"]
+	path = omniauth
+	url = git@github.com:omniauth/omniauth.git
+[submodule "rails_admin"]
+	path = rails_admin
+	url = git@github.com:railsadminteam/rails_admin.git
+[submodule "github-changelog-generator"]
+	path = github-changelog-generator
+	url = git@github.com:github-changelog-generator/github-changelog-generator.git
+[submodule "bullet"]
+	path = bullet
+	url = git@github.com:flyerhzm/bullet.git
+[submodule "middleman"]
+	path = middleman
+	url = git@github.com:middleman/middleman.git
+[submodule "paper_trail"]
+	path = paper_trail
+	url = git@github.com:paper-trail-gem/paper_trail.git
+[submodule "better_errors"]
+	path = better_errors
+	url = git@github.com:BetterErrors/better_errors.git
+[submodule "mailcatcher"]
+	path = mailcatcher
+	url = git@github.com:sj26/mailcatcher.git
+[submodule "dotenv"]
+	path = dotenv
+	url = git@github.com:bkeepers/dotenv.git
+[submodule "guard"]
+	path = guard
+	url = git@github.com:guard/guard.git
+[submodule "zammad"]
+	path = zammad
+	url = git@github.com:zammad/zammad.git
+[submodule "cancan"]
+	path = cancan
+	url = git@github.com:ryanb/cancan.git
+[submodule "foreman"]
+	path = foreman
+	url = git@github.com:ddollar/foreman.git
